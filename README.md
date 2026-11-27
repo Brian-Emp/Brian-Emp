@@ -25,6 +25,7 @@
 ![PHP](https://img.shields.io/badge/PHP-FFFFFF?style=for-the-badge&logo=php)
 ![TypeScript](https://img.shields.io/badge/TypeScript-FFFFFF?style=for-the-badge&logo=typescript)
 ![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask)
+![Symfony](https://img.shields.io/badge/Symfony-FFFFFF?style=for-the-badge&logo=symfony)
 ![MySQL](https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql)
 ![Docker](https://img.shields.io/badge/Docker-FFFFFF?style=for-the-badge&logo=docker)
 ![Linux](https://img.shields.io/badge/Linux-FFFFFF?style=for-the-badge&logo=linux)
@@ -32,10 +33,11 @@
  
 ### 🔭 Currently working on
  
-- 📄 **Catalog Generator** — Node.js/TS frontend + Python/WeasyPrint PDF pipeline, with optionnal AI features
+- 🎓 **School projects** — Symfony (PHP) evaluations & workshops, infrastructure labs
+- 📄 **Catalog Generator** — Node.js/TS frontend + Python/WeasyPrint PDF pipeline, with optional AI features
 - 🤖 **Self-hosted AI stack** (Ollama + Open WebUI) on Apple Silicon
+- 📱 **Koroo** — iOS habit & routine app (SwiftUI) with a companion that grows with your consistency; an AI-assisted side project to explore the iOS ecosystem
 - 🗒️ **Personal projects** (Python Blackjack, Weather API App, TypeScript Todolist App, ...)
-- 🧪 **Infrastructure labs & school projects**
 
 ---
 
