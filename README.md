@@ -27,13 +27,16 @@
 ![Python](https://img.shields.io/badge/Python-FFFFFF?style=for-the-badge&logo=python)
 ![PHP](https://img.shields.io/badge/PHP-FFFFFF?style=for-the-badge&logo=php)
 ![TypeScript](https://img.shields.io/badge/TypeScript-FFFFFF?style=for-the-badge&logo=typescript)
+![Kotlin](https://img.shields.io/badge/Kotlin-FFFFFF?style=for-the-badge&logo=kotlin)
 ![Node.js](https://img.shields.io/badge/Node.js-FFFFFF?style=for-the-badge&logo=nodedotjs)
 ![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask)
 ![Symfony](https://img.shields.io/badge/Symfony-FFFFFF?style=for-the-badge&logo=symfony)
+![Twig](https://img.shields.io/badge/Twig-FFFFFF?style=for-the-badge&logo=twig)
 ![MySQL](https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql)
 ![Docker](https://img.shields.io/badge/Docker-FFFFFF?style=for-the-badge&logo=docker)
 ![Linux](https://img.shields.io/badge/Linux-FFFFFF?style=for-the-badge&logo=linux)
 ![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git)
+![Ollama](https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama)
  
 ### 🔭 Currently working on
 
