@@ -15,15 +15,19 @@
 ### 🚀 About me
  
 - 🎓 BTS SIO SLAM student at **EPSI Lyon**, France
-- 💻 I build across the stack — **PHP**, **Python/Flask**, **TypeScript**, **MySQL**
-- 🛠️ Into infrastructure labs, technical documentation & local AI setups
+- 💻 Full-stack web developer: **PHP** (vanilla & **Symfony**), **TypeScript/Node.js**, **Python/Flask**, **MySQL**
+- 🛠️ Also into infrastructure (Linux, Docker, networking labs), technical documentation & self-hosted AI setups
 - 👊 Off-screen: climbing, running, freestyle scootering & life/travel vlogs
  
 ### 🧰 Tech Stack
  
+![HTML5](https://img.shields.io/badge/HTML5-FFFFFF?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-FFFFFF?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFFFFF?style=for-the-badge&logo=javascript)
 ![Python](https://img.shields.io/badge/Python-FFFFFF?style=for-the-badge&logo=python)
 ![PHP](https://img.shields.io/badge/PHP-FFFFFF?style=for-the-badge&logo=php)
 ![TypeScript](https://img.shields.io/badge/TypeScript-FFFFFF?style=for-the-badge&logo=typescript)
+![Node.js](https://img.shields.io/badge/Node.js-FFFFFF?style=for-the-badge&logo=nodedotjs)
 ![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask)
 ![Symfony](https://img.shields.io/badge/Symfony-FFFFFF?style=for-the-badge&logo=symfony)
 ![MySQL](https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql)
