@@ -32,12 +32,16 @@
 ![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git)
  
 ### 🔭 Currently working on
- 
-- 🎓 **School projects** — Symfony (PHP) evaluations & workshops, infrastructure labs
-- 📄 **Catalog Generator** — Node.js/TS frontend + Python/WeasyPrint PDF pipeline, with optional AI features
+
+- ✅ **Done.** — minimal to-do app built without any framework: vanilla TypeScript frontend, PHP/JSON API, MySQL (PDO). Auth with bcrypt + sessions, multiple lists per user, dark/light theme, FR/EN interface *(in development)*
+- 🌦️ **Breeze** — PHP weather app using the Météo Concept API: 6-day forecast, detailed daily view, 7-day charts, unit/language/city preferences
 - 🤖 **Self-hosted AI stack** (Ollama + Open WebUI) on Apple Silicon
 - 📱 **Koroo** — iOS habit & routine app (SwiftUI) with a companion that grows with your consistency; an AI-assisted side project to explore the iOS ecosystem
-- 🗒️ **Personal projects** (Python Blackjack, Weather API App, TypeScript Todolist App, ...)
+- 🎓 **Coursework** — Symfony evaluations, infrastructure labs, and small games/apps from my classes (Blackjack, Hangman, Ecovoit, ...)
+
+### 💼 Internship
+
+- 📄 **Catalog Generator** — Node.js/TS frontend + Python/WeasyPrint PDF pipeline with optional AI features. Built during my internship; the company still maintains and improves it.
 
 ---
 
